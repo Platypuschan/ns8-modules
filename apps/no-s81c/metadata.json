@@ -1,0 +1,22 @@
+{
+  "name": "No s81c",
+  "description": {
+    "en": "Removes the dependency of the NS8 WebGUI on the fonts hosted at s81c.com and serves them locally.",
+    "de": "Entfernt die Abhängigkeit der NS8-WebGUI von den Schriftarten von s81c.com und hostet diese lokal."
+  },
+  "categories": [
+    "system_administration"
+  ],
+  "authors": [
+    {
+      "name": "Platypuschan"
+    }
+  ],
+  "docs": {
+    "documentation_url": "https://github.com/Platypuschan/ns8-no-s81c#readme",
+    "bug_url": "https://github.com/Platypuschan/ns8-no-s81c/issues",
+    "code_url": "https://github.com/Platypuschan/ns8-no-s81c",
+    "relnotes_url": "https://github.com/Platypuschan/ns8-no-s81c/releases"
+  },
+  "source": "ghcr.io/platypuschan/no-s81c"
+}
