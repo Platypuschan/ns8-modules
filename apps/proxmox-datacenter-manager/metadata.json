@@ -4,7 +4,7 @@
     "en": "Central overview and management of many Proxmox VE and Proxmox Backup Server installations, with HTTPS routing, persistent data and backup/restore support.",
     "de": "Zentrale Übersicht und Verwaltung vieler Proxmox-VE- und Proxmox-Backup-Server-Installationen mit HTTPS-Routing, persistenten Daten und Backup/Restore."
   },
-  "categories": ["system"],
+  "categories": ["system_administration"],
   "authors": [
     {"name": "Platypuschan"}
   ],
