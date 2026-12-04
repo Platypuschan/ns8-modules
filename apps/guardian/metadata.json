@@ -1,0 +1,18 @@
+{
+  "name": "Guardian",
+  "description": {
+    "en": "Protects each NS8 host with its own CrowdSec engine and shares detected bans between your hosts, without the CrowdSec cloud. Detects failed logins and scans for NS8 applications from the Traefik access log, in a way that clients cannot forge. Status, allowlist and unban in the NS8 interface.",
+    "de": "Schützt jeden NS8-Host mit einer eigenen CrowdSec-Engine und teilt erkannte Sperren zwischen deinen Hosts, ohne CrowdSec-Cloud. Erkennt fehlgeschlagene Anmeldungen und Scans für NS8-Anwendungen fälschungssicher aus dem Traefik-Zugriffslog. Mit Status, Allowlist und Aufheben in der NS8-Oberfläche."
+  },
+  "categories": ["security"],
+  "authors": [
+    {"name": "Platypuschan"}
+  ],
+  "docs": {
+    "documentation_url": "https://github.com/Platypuschan/ns8-guardian#readme",
+    "bug_url": "https://github.com/Platypuschan/ns8-guardian/issues",
+    "code_url": "https://github.com/Platypuschan/ns8-guardian",
+    "relnotes_url": "https://github.com/Platypuschan/ns8-guardian/releases"
+  },
+  "source": "ghcr.io/platypuschan/guardian"
+}
