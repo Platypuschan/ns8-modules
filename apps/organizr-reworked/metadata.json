@@ -1,8 +1,8 @@
 {
   "name": "Organizr Reworked",
   "description": {
-    "en": "Unified dashboard for self-hosted services and bookmarks on NS8.",
-    "de": "Gemeinsames Dashboard für selbst gehostete Dienste und Lesezeichen auf NS8."
+    "en": "Organizr dashboard for your self-hosted services and bookmarks, on a current runtime image instead of the outdated official one. Set up by NS8 without the wizard, with Active Directory login, a break-glass admin, Traefik integration and NS8 backup.",
+    "de": "Organizr-Dashboard für deine selbst gehosteten Dienste und Lesezeichen, mit aktuellem Runtime-Image statt des veralteten offiziellen. Fertig eingerichtet ohne Wizard, Anmeldung über Active Directory, Notfall-Admin, Traefik-Anbindung und NS8-Backup."
   },
   "categories": ["collaboration"],
   "authors": [{"name": "Platypuschan"}],

@@ -1,8 +1,8 @@
 {
   "name": "Vaultwarden Reworked",
   "description": {
-    "en": "Self-hosted password manager (Vaultwarden) for NS8 with single sign-on through idp-reworked and a native admin interface.",
-    "de": "Selbst gehosteter Passwortmanager (Vaultwarden) für NS8 mit Single Sign-on über idp-reworked und nativer Administrationsoberfläche."
+    "en": "Vaultwarden password manager for your own use, available only through single sign-on (idp-reworked) with Active Directory: access by AD group, automatic revocation when removed from the group, and administration including admin access directly in the NS8 interface.",
+    "de": "Vaultwarden-Passwortmanager für den eigenen Bedarf, nur per Single Sign-on (idp-reworked) mit Active Directory nutzbar: Zugang über AD-Gruppe, automatischer Widerruf bei Gruppenentzug und Verwaltung samt Admin-Zugang direkt in der NS8-Oberfläche."
   },
   "categories": ["security"],
   "authors": [

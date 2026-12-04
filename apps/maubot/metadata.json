@@ -1,8 +1,8 @@
 {
   "name": "maubot",
   "description": {
-    "en": "Run plugin-based Matrix bots and manage bot accounts, plugins, and instances through a web interface.",
-    "de": "Plugin-basiertes Matrix-Bot-System mit Web-Verwaltungsoberfläche."
+    "en": "maubot, the plugin system for Matrix bots, with a continuously refreshed image and preinstalled plugin libraries. Admin access and homeservers directly in the NS8 interface, webhooks through Traefik, and backup while running.",
+    "de": "maubot, das Plugin-System für Matrix-Bots, mit aktuell gehaltenem Image und vorinstallierten Plugin-Bibliotheken. Admin-Zugang und Homeserver direkt in der NS8-Oberfläche, Webhooks über Traefik und Backup im laufenden Betrieb."
   },
   "categories": ["collaboration"],
   "authors": [

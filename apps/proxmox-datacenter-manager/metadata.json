@@ -1,8 +1,8 @@
 {
   "name": "Proxmox Datacenter Manager",
   "description": {
-    "en": "Central overview and management of many Proxmox VE and Proxmox Backup Server installations, with HTTPS routing, persistent data and backup/restore support.",
-    "de": "Zentrale Übersicht und Verwaltung vieler Proxmox-VE- und Proxmox-Backup-Server-Installationen mit HTTPS-Routing, persistenten Daten und Backup/Restore."
+    "en": "Proxmox Datacenter Manager for many Proxmox VE and Backup Server installations, with its own slim image. With the Traefik certificate used in PDM, an adapted interface (reachability status, resources first, full-height consoles), switchable options and NS8 backup.",
+    "de": "Proxmox Datacenter Manager für viele Proxmox-VE- und Backup-Server-Installationen mit eigenem schlanken Image. Mit Traefik-Zertifikat in PDM, angepasster Oberfläche (Erreichbarkeitsstatus, Ressourcen zuerst, Konsolen in voller Höhe), schaltbaren Optionen und NS8-Backup."
   },
   "categories": ["system_administration"],
   "authors": [

@@ -1,8 +1,8 @@
 {
   "name": "IdP Reworked",
   "description": {
-    "en": "Single sign-on for NS8 applications based on Keycloak, with one realm per user domain, client access groups, site policies and optional device-certificate sign-in.",
-    "de": "Single Sign-on für NS8-Anwendungen auf Basis von Keycloak mit einem Realm je Benutzerdomäne, Client-Zugriffsgruppen, Betriebsrichtlinien und optionaler Anmeldung per Gerätezertifikat."
+    "en": "Single sign-on for your NS8 applications, built on Keycloak and your NS8 user directory: access per application by AD group, group claim for admin rights, optional device-certificate sign-in, Guardian integration and mail through the NS8 smarthost.",
+    "de": "Gemeinsame Anmeldung (Single Sign-on) für deine NS8-Anwendungen, aufbauend auf Keycloak und deinem NS8-Benutzerverzeichnis: Zugriff pro Anwendung per AD-Gruppe, Gruppen-Claim für Admin-Rechte, optionale Anmeldung mit Gerätezertifikat, Guardian-Anbindung und Mail über den NS8-Smarthost."
   },
   "categories": ["security"],
   "authors": [
