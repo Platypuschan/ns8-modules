@@ -1,8 +1,8 @@
 {
   "name": "Traefik Reworked",
   "description": {
-    "en": "Core module: the NS8 reverse proxy Traefik with optional TLS client certificates per route, a pinned Traefik runtime and security updates. It replaces the traefik instance of a node and is updated from this catalog.",
-    "de": "Kernmodul: der NS8-Reverse-Proxy Traefik mit optionalen TLS-Clientzertifikaten je Route, gepinnter Traefik-Runtime und Sicherheitsupdates. Es ersetzt die Traefik-Instanz eines Knotens und wird über diesen Katalog aktualisiert."
+    "en": "Core module: replaces the node's Traefik reverse proxy. In addition to the standard it requests TLS client certificates per route (device-certificate sign-in in idp-reworked) and writes the User-Agent to the access log for CrowdSec attack detection. Pinned, tested Traefik version, updates through this catalog, and it can be reverted to upstream at any time.",
+    "de": "Kernmodul: ersetzt den Traefik-Reverse-Proxy des Nodes. Zusätzlich zum Standard fordert er pro Route TLS-Clientzertifikate an (Gerätezertifikat-Anmeldung im idp-reworked) und schreibt den User-Agent ins Zugriffslog für die Angriffserkennung von CrowdSec. Gepinnte, geprüfte Traefik-Version, Updates über diesen Katalog, jederzeit auf Upstream zurückstellbar."
   },
   "categories": ["system_administration"],
   "authors": [
