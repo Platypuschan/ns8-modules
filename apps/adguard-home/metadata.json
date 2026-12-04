@@ -1,8 +1,8 @@
 {
   "name": "adguard-home",
   "description": {
-    "en": "Network-wide DNS server that blocks ads and trackers, with DNS-over-HTTPS.",
-    "de": "Netzwerkweiter DNS-Server, der Werbung und Tracker blockiert, mit DNS-over-HTTPS."
+    "en": "AdGuard Home as a DNS server for your network that blocks ads and trackers. Runs without the setup wizard and with a generated admin password, serves port 53 on selectable node addresses (with a port check), offers DNS-over-HTTPS through Traefik and keeps its configuration in the NS8 backup.",
+    "de": "AdGuard Home als DNS-Server für dein Netz, der Werbung und Tracker blockiert. Läuft ohne Setup-Assistent mit generiertem Admin-Passwort, bedient Port 53 auf wählbaren Node-Adressen (mit Portprüfung), bietet DNS-over-HTTPS über Traefik und sichert die Konfiguration im NS8-Backup."
   },
   "categories": ["security", "system_administration"],
   "authors": [
