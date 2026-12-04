@@ -1,8 +1,8 @@
 {
   "name": "Samba Reworked",
   "description": {
-    "en": "NS8 Samba with cross-cluster AD domain-controller join and replication alerts.",
-    "de": "NS8 Samba mit clusterübergreifendem AD-Domänenbeitritt und Replikationsmeldungen."
+    "en": "The official NS8 Samba, extended with joining an existing AD domain of another NS8 system as an additional domain controller (wizard in the UI, with pre-checks) and with ntfy alerts for replication failures. Follows the upstream release daily.",
+    "de": "Offizielles NS8-Samba, erweitert um den Beitritt als zusätzlicher Domänencontroller zu einer bestehenden AD-Domäne eines anderen NS8-Systems (Assistent in der Oberfläche, mit Vorabprüfungen) und um ntfy-Meldungen bei Replikationsfehlern. Folgt täglich dem Upstream-Release."
   },
   "categories": ["collaboration", "storage"],
   "authors": [
